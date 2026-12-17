@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BB ","AC ","   "],"key":{"C":{"item":"minecraft:planks","data":5},"A":{"item":"minecraft:wooden_slab","data":5},"B":{"item":"minecraft:stick"}},"result":{"item":"craftsman:dark_oak_desk","count":1}}

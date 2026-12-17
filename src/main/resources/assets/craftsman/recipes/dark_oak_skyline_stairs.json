@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["M  ","MK ","MM "],"key":{"M":{"item":"minecraft:planks","data":5},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:dark_oak_skyline_stairs","count":4}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BBA"," C ","   "],"key":{"C":{"item":"minecraft:torch"},"A":{"item":"minecraft:iron_nugget"},"B":{"item":"minecraft:glass_pane"}},"result":{"item":"craftsman:cross_lantern","count":1}}

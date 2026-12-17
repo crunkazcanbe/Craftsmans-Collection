@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["AA "," C ","   "],"key":{"C":{"item":"minecraft:glass_pane"},"A":{"item":"minecraft:dye","data":4}},"result":{"item":"craftsman:blue_ornament","count":2}}

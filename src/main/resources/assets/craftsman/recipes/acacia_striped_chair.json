@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["AA "," C ","   "],"key":{"C":{"item":"minecraft:planks","data":4},"A":{"item":"minecraft:wooden_slab","data":4}},"result":{"item":"craftsman:acacia_striped_chair","count":1}}

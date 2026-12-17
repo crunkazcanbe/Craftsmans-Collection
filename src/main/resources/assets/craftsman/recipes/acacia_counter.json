@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["B A","AC ","   "],"key":{"C":{"item":"minecraft:planks","data":4},"A":{"item":"minecraft:wooden_slab","data":4},"B":{"item":"minecraft:stick"}},"result":{"item":"craftsman:acacia_counter","count":1}}

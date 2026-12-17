@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BBA"," C ","   "],"key":{"C":{"item":"minecraft:slime_ball"},"A":{"item":"minecraft:dye","data":15},"B":{"item":"minecraft:string"}},"result":{"item":"craftsman:skeleton_balloon","count":2}}

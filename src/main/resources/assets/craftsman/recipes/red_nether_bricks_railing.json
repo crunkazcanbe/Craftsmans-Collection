@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MKM","M M"],"key":{"M":{"item":"minecraft:red_nether_brick","data":0},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:red_nether_bricks_railing","count":6}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["AA "," C ","   "],"key":{"C":{"item":"minecraft:glowstone_dust"},"A":{"item":"minecraft:iron_nugget"}},"result":{"item":"craftsman:thin_garden_light","count":1}}

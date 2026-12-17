@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MK ","M  ","MM "],"key":{"M":{"item":"minecraft:stone","data":6},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:andesite_compact_stairs","count":4}}

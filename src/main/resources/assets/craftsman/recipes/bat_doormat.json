@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["B A"," C ","   "],"key":{"C":{"item":"minecraft:carpet","data":12},"A":{"item":"minecraft:string"},"B":{"item":"minecraft:dye","data":0}},"result":{"item":"craftsman:bat_doormat","count":1}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MKM","MMM"],"key":{"M":{"item":"minecraft:brick_block","data":0},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:bricks_balcony","count":6}}

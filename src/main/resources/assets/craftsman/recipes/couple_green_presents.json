@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BA "," C ","   "],"key":{"C":{"item":"minecraft:paper"},"A":{"item":"minecraft:dye","data":2},"B":{"item":"minecraft:chest"}},"result":{"item":"craftsman:couple_green_presents","count":1}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["A  "," C ","   "],"key":{"C":{"item":"minecraft:wheat"},"A":{"item":"minecraft:string"}},"result":{"item":"craftsman:standing_hay_bale","count":1}}

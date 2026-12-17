@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["A A"," C ","   "],"key":{"C":{"item":"craftsman:garland"},"A":{"item":"minecraft:glowstone_dust"}},"result":{"item":"craftsman:white_lights_garland","count":1}}

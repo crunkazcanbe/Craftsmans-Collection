@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["B A"," C ","   "],"key":{"C":{"item":"minecraft:slime_ball"},"A":{"item":"minecraft:gold_nugget"},"B":{"item":"minecraft:string"}},"result":{"item":"craftsman:golden_balloon","count":2}}

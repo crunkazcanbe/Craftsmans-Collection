@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" A "," C ","   "],"key":{"C":{"item":"minecraft:ice"},"A":{"item":"minecraft:packed_ice"}},"result":{"item":"craftsman:thick_icicle","count":2}}

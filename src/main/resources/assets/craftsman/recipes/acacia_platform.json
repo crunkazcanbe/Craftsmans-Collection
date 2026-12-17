@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MMM","K K"],"key":{"M":{"item":"minecraft:planks","data":4},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:acacia_platform","count":6}}

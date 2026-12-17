@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["M  ","MM ","MMX"],"key":{"M":{"item":"minecraft:mossy_cobblestone","data":0},"X":{"item":"minecraft:flint"}},"result":{"item":"craftsman:mossy_cobblestone_attic_roof","count":6}}

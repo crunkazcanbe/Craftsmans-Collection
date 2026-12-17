@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["M  ","MK ","MM "],"key":{"M":{"item":"minecraft:stonebrick","data":0},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:stone_bricks_skyline_stairs","count":4}}

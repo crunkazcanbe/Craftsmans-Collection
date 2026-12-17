@@ -1,0 +1,1 @@
+{"textures":{"particle":"#a"},"elements":[{"from":[4,0,4],"to":[12,16,12],"faces":{"down":{"uv":[4,4,12,12],"texture":"#a"},"up":{"uv":[4,4,12,12],"texture":"#a"},"north":{"uv":[4,0,12,16],"texture":"#a"},"south":{"uv":[4,0,12,16],"texture":"#a"},"west":{"uv":[4,0,12,16],"texture":"#a"},"east":{"uv":[4,0,12,16],"texture":"#a"}}}]}

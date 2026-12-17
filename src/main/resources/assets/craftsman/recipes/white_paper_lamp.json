@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["PDP","PTP"],"key":{"P":{"item":"minecraft:paper"},"D":{"item":"minecraft:dye","data":15},"T":{"item":"minecraft:torch"}},"result":{"item":"craftsman:white_paper_lamp","count":2}}

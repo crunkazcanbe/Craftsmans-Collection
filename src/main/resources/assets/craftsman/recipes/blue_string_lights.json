@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BA "," C ","   "],"key":{"C":{"item":"minecraft:glowstone_dust"},"A":{"item":"minecraft:string"},"B":{"item":"minecraft:dye","data":12}},"result":{"item":"craftsman:blue_string_lights","count":4}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["ABA"," C ","   "],"key":{"C":{"item":"minecraft:slime_ball"},"A":{"item":"minecraft:bone"},"B":{"item":"minecraft:string"}},"result":{"item":"craftsman:ghost_balloon","count":2}}

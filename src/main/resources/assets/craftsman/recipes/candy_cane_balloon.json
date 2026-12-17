@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BAB"," C ","   "],"key":{"C":{"item":"minecraft:slime_ball"},"A":{"item":"minecraft:sugar"},"B":{"item":"minecraft:string"}},"result":{"item":"craftsman:candy_cane_balloon","count":2}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["M  ","MM ","MMK"],"key":{"M":{"item":"minecraft:planks","data":2},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:birch_terrace_stairs","count":4}}

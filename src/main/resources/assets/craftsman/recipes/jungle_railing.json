@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MKM","M M"],"key":{"M":{"item":"minecraft:planks","data":3},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:jungle_railing","count":6}}

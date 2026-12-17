@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BAA","AC ","   "],"key":{"C":{"item":"minecraft:stick"},"A":{"item":"minecraft:iron_nugget"},"B":{"item":"minecraft:glass_pane"}},"result":{"item":"craftsman:reinforced_torch","count":1}}

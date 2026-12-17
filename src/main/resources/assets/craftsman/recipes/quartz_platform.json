@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MMM","K K"],"key":{"M":{"item":"minecraft:quartz_block","data":0},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:quartz_platform","count":6}}

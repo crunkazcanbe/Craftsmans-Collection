@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BB ","AC ","   "],"key":{"C":{"item":"minecraft:torch"},"A":{"item":"minecraft:iron_nugget"},"B":{"item":"minecraft:glass_pane"}},"result":{"item":"craftsman:wall_lamp","count":1}}

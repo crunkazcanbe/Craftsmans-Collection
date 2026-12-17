@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["GGG","GOG","GGG"],"key":{"G":{"item":"minecraft:glass"},"O":{"item":"minecraft:obsidian"}},"result":{"item":"craftsman:one_way_glass","count":8}}

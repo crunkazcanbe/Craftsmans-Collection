@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BAA","AC ","   "],"key":{"C":{"item":"minecraft:planks","data":1},"A":{"item":"minecraft:wooden_slab","data":1},"B":{"item":"minecraft:stick"}},"result":{"item":"craftsman:spruce_cupboard_counter","count":1}}

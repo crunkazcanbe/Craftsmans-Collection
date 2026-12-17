@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MXM","MMM"],"key":{"M":{"item":"minecraft:brick_block","data":0},"X":{"item":"minecraft:stone_slab","data":0}},"result":{"item":"craftsman:bricks_balustrade_bridge","count":3}}

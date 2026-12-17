@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["S","W","W"],"key":{"S":{"item":"minecraft:stick"},"W":{"item":"minecraft:wool","data":6}},"result":{"item":"craftsman:pink_curtain","count":2}}

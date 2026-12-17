@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" X ","M M"],"key":{"M":{"item":"minecraft:planks","data":1},"X":{"item":"minecraft:stick"}},"result":{"item":"craftsman:spruce_planks_top_roof","count":3}}

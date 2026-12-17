@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["W","T","S"],"key":{"W":{"item":"minecraft:wool","data":14},"T":{"item":"minecraft:torch"},"S":{"item":"minecraft:stick"}},"result":{"item":"craftsman:red_lamp","count":1}}

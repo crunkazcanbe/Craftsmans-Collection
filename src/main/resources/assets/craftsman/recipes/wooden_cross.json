@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["AAA"," C ","   "],"key":{"C":{"item":"minecraft:stone","data":0},"A":{"item":"minecraft:stick"}},"result":{"item":"craftsman:wooden_cross","count":1}}

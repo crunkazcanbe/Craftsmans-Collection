@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["W  ","WWW","S S"],"key":{"W":{"item":"minecraft:wool","data":0},"S":{"item":"minecraft:wooden_slab","data":5}},"result":{"item":"craftsman:white_couch","count":2}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["AAA"," C ","   "],"key":{"C":{"item":"minecraft:planks","data":0},"A":{"item":"minecraft:wooden_slab","data":0}},"result":{"item":"craftsman:oak_triple_drawer","count":1}}

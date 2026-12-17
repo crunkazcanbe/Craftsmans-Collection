@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MX ","M  ","MM "],"key":{"M":{"item":"minecraft:stained_hardened_clay","data":0},"X":{"item":"minecraft:brick"}},"result":{"item":"craftsman:white_tile_steep_roof","count":6}}

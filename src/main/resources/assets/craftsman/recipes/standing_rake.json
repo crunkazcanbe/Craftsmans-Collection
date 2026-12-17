@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" A "," C ","   "],"key":{"C":{"item":"minecraft:stick"},"A":{"item":"minecraft:iron_ingot"}},"result":{"item":"craftsman:standing_rake","count":1}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["M  ","MX ","MM "],"key":{"M":{"item":"minecraft:concrete","data":0},"X":{"item":"minecraft:flint"}},"result":{"item":"craftsman:white_concrete_upper_steep_roof","count":6}}

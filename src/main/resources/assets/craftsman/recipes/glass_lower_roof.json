@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["X  ","MMM"],"key":{"M":{"item":"minecraft:glass_pane"},"X":{"item":"minecraft:iron_nugget"}},"result":{"item":"craftsman:glass_lower_roof","count":6}}

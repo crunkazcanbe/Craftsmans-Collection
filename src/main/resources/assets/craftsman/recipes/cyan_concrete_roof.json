@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["X  ","MM ","MMM"],"key":{"M":{"item":"minecraft:concrete","data":9},"X":{"item":"minecraft:flint"}},"result":{"item":"craftsman:cyan_concrete_roof","count":6}}

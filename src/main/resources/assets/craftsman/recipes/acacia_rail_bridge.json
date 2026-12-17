@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["PPP","L L"],"key":{"P":{"item":"minecraft:wooden_slab","data":4},"L":{"item":"minecraft:log2","data":0}},"result":{"item":"craftsman:acacia_rail_bridge","count":3}}

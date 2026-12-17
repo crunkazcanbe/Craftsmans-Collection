@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" BA","AC ","   "],"key":{"C":{"item":"minecraft:planks","data":2},"A":{"item":"minecraft:wooden_slab","data":2},"B":{"item":"minecraft:stick"}},"result":{"item":"craftsman:birch_kitchen_sink","count":1}}

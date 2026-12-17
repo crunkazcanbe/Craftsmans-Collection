@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["TIT"," I "," I "],"key":{"I":{"item":"minecraft:iron_ingot"},"T":{"item":"minecraft:torch"}},"result":{"item":"craftsman:double_street_lamp","count":2}}

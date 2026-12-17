@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["P","D"],"key":{"P":{"item":"minecraft:pumpkin"},"D":{"item":"minecraft:dye","data":0}},"result":{"item":"craftsman:carved_screaming_pumpkin","count":1}}

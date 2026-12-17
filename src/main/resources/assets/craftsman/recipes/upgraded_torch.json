@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["A A","AC ","   "],"key":{"C":{"item":"minecraft:stick"},"A":{"item":"minecraft:iron_nugget"}},"result":{"item":"craftsman:upgraded_torch","count":1}}

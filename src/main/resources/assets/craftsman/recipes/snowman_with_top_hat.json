@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" A "," C ","   "],"key":{"C":{"item":"minecraft:snow"},"A":{"item":"minecraft:coal","data":0}},"result":{"item":"craftsman:snowman_with_top_hat","count":1}}

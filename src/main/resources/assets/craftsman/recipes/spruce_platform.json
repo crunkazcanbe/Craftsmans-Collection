@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MMM","K K"],"key":{"M":{"item":"minecraft:planks","data":1},"K":{"item":"minecraft:ladder"}},"result":{"item":"craftsman:spruce_platform","count":6}}

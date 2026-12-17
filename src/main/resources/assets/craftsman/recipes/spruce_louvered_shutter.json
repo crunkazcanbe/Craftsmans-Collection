@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["S S","PPP","S S"],"key":{"S":{"item":"minecraft:stick"},"P":{"item":"minecraft:wooden_slab","data":1}},"result":{"item":"craftsman:spruce_louvered_shutter","count":2}}

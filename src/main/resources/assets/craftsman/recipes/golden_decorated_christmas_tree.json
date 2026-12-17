@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["A A"," C ","   "],"key":{"C":{"item":"minecraft:sapling","data":1},"A":{"item":"minecraft:leaves","data":1}},"result":{"item":"craftsman:golden_decorated_christmas_tree","count":2}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["N","T","W"],"key":{"N":{"item":"minecraft:iron_nugget"},"T":{"item":"minecraft:torch"},"W":{"item":"minecraft:wool","data":8}},"result":{"item":"craftsman:light_gray_ceiling_light","count":1}}

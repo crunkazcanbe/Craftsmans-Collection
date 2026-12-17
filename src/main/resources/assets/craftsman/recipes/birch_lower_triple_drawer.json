@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["ABA"," C ","   "],"key":{"C":{"item":"minecraft:planks","data":2},"A":{"item":"minecraft:wooden_slab","data":2},"B":{"item":"minecraft:stick"}},"result":{"item":"craftsman:birch_lower_triple_drawer","count":1}}

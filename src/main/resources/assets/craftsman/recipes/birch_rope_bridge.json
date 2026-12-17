@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["T T","PPP"],"key":{"T":{"item":"minecraft:string"},"P":{"item":"minecraft:wooden_slab","data":2}},"result":{"item":"craftsman:birch_rope_bridge","count":3}}

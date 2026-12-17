@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" N ","CIC"],"key":{"N":{"item":"minecraft:gold_nugget"},"C":{"item":"minecraft:torch"},"I":{"item":"minecraft:gold_ingot"}},"result":{"item":"craftsman:golden_small_chandelier","count":1}}

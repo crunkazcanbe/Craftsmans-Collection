@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["M M","MGM","M M"],"key":{"M":{"item":"minecraft:nether_brick","data":0},"G":{"item":"minecraft:glass"}},"result":{"item":"craftsman:nether_bricks_gothic_window","count":2}}

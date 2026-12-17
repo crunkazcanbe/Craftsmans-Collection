@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" A "," C ","   "],"key":{"C":{"item":"minecraft:stone","data":0},"A":{"item":"minecraft:cobblestone"}},"result":{"item":"craftsman:tall_gravestone","count":1}}

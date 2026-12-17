@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MMM","MGM"],"key":{"M":{"item":"minecraft:iron_ingot"},"G":{"item":"minecraft:glass_pane"}},"result":{"item":"craftsman:metal_arched_window","count":2}}

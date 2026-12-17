@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BA "," C ","   "],"key":{"C":{"item":"minecraft:snowball"},"A":{"item":"minecraft:sugar"},"B":{"item":"minecraft:dye","data":5}},"result":{"item":"craftsman:purple_candy_cane_block","count":4}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" X ","M M"],"key":{"M":{"item":"minecraft:stained_hardened_clay","data":0},"X":{"item":"minecraft:flint"}},"result":{"item":"craftsman:white_terracotta_top_roof","count":3}}

@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"facing":"north"},"apply":{"model":"craftsman:purple_ornament__0"}},{"when":{"facing":"east"},"apply":{"model":"craftsman:purple_ornament__0","y":90}},{"when":{"facing":"south"},"apply":{"model":"craftsman:purple_ornament__0","y":180}},{"when":{"facing":"west"},"apply":{"model":"craftsman:purple_ornament__0","y":270}}]}

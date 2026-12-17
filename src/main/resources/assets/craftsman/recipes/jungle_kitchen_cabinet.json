@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["B  ","AC ","   "],"key":{"C":{"item":"minecraft:planks","data":3},"A":{"item":"minecraft:wooden_slab","data":3},"B":{"item":"minecraft:stick"}},"result":{"item":"craftsman:jungle_kitchen_cabinet","count":1}}

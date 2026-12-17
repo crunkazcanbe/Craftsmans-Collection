@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"on":"true"},"apply":{"model":"craftsman:redstone_lamp_slab__0"}},{"when":{"on":"false"},"apply":{"model":"craftsman:redstone_lamp_slab__1"}}]}

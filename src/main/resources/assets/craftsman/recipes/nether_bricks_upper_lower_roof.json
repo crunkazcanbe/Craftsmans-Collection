@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MMX","MMM"],"key":{"M":{"item":"minecraft:nether_brick","data":0},"X":{"item":"minecraft:flint"}},"result":{"item":"craftsman:nether_bricks_upper_lower_roof","count":6}}

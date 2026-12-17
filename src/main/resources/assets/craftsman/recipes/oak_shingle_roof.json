@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["X  ","MM ","MMM"],"key":{"M":{"item":"minecraft:wooden_slab","data":0},"X":{"item":"minecraft:stick"}},"result":{"item":"craftsman:oak_shingle_roof","count":6}}

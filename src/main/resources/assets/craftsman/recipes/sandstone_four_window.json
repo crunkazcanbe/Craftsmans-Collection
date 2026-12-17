@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["MGM","GMG","MGM"],"key":{"M":{"item":"minecraft:sandstone","data":0},"G":{"item":"minecraft:glass_pane"}},"result":{"item":"craftsman:sandstone_four_window","count":2}}

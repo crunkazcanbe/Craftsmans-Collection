@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" A "," C ","   "],"key":{"C":{"item":"minecraft:planks","data":5},"A":{"item":"minecraft:wooden_slab","data":5}},"result":{"item":"craftsman:dark_oak_modern_chair","count":1}}
